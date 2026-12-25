@@ -66,7 +66,8 @@ Client cards can hold health details such as allergies. Ask clients before recor
 ## Before you teach from it
 
 - The lessons need a review by an experienced makeup artist, especially the safety notes.
-- The sources and videos were found by web search. The videos have not been watched yet, and the lessons have not been checked against the full source pages.
+- The main skin and eye safety notes were compared with the AAD, AAO and FDA pages on 25 December 2026. The Indian qualification pages and the Lab Muffin page have not been checked.
+- The videos were found by web search and have not been watched yet.
 - Step times are estimates.
 - This is not a certified course, and it does not replace medical advice.
 
