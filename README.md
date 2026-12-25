@@ -63,4 +63,6 @@ Client cards can hold health details such as allergies. Ask clients before recor
 
 ## Licence
 
-No licence has been chosen yet for the code and lesson text. The photos are by other people and are used under CC BY 2.0. See [CREDITS.md](CREDITS.md).
+- **Code**, including the face chart and diagrams: [MIT](LICENSE).
+- **Lesson text** in `lessons.js`, in both languages: [CC BY 4.0](LICENSE-CONTENT.txt). You can share and adapt it, including commercially, if you give credit, link to the licence and say what you changed. Credit it as "Oppanai by yaazhnilan" with a link to this repository.
+- **Photos**: by other people, under CC BY 2.0. See [CREDITS.md](CREDITS.md). The two licences above do not cover them.
