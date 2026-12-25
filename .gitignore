@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Installed packages and build output
+node_modules/
+dist/
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
