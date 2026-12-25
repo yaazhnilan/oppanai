@@ -39,6 +39,7 @@ Then open <http://localhost:8000>. Use a web server like this one, because openi
 | `lessons.js` | Lessons, sources and kit list |
 | `art.js` | The face chart and lesson diagrams |
 | `img/` | Photos, credited in [CREDITS.md](CREDITS.md) |
+| `tools/check_links.py` | Checks that every video and source link still works |
 
 ### Editing a lesson
 
@@ -47,6 +48,14 @@ All course text is in `lessons.js`, written as `['Tamil', 'English']` pairs. A c
 - Keep the lesson ids (`c-kit`, `c-base` and so on). Saved progress depends on them.
 - Quiz answers and assessment ticks are saved by position, so reordering them changes what people have already saved.
 - When you change a lesson, update the "last revised" date in `app.js`, in both languages.
+
+### Checking the links
+
+```
+python3 tools/check_links.py
+```
+
+It lists each video and source as ok, gone, to look at, or not checked. It needs only Python 3 and changes nothing.
 
 ## Saved data
 
